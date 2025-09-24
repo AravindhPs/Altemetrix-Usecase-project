@@ -1,0 +1,30 @@
+<div class="form-container">
+  <h2>Add Investment</h2>
+  <form [formGroup]="investmentForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label>Asset Type:</label>
+      <input formControlName="assetType" type="text" placeholder="Enter asset type" />
+       <div *ngIf="showError('assetType')" class="error">Required</div>
+    </div>
+
+    <div class="form-group">
+      <label>Quantity:</label>
+      <input formControlName="quantity" type="number" placeholder="Enter quantity" />
+       <div *ngIf="showError('quantity')" class="error">Required and value should be greater than 0</div>
+    </div>
+
+    <div class="form-group">
+      <label>Purchase Price:</label>
+      <input formControlName="purchasePrice" type="number" placeholder="Enter purchase price" />
+      <div *ngIf="showError('purchasePrice')" class="error">Required and value should be greater than 0</div>
+    </div>
+
+    <div class="form-group">
+      <label>Date:</label>
+      <input formControlName="date" type="date" [min]="today" />
+     <div *ngIf="showError('date')" class="error">Required</div>
+    </div>
+
+    <button type="submit">Add Investment</button>
+  </form>
+</div>

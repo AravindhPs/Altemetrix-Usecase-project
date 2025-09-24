@@ -1,0 +1,40 @@
+.dashboard-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+}
+
+.dashboard-title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 40px;
+}
+
+.add-investment-btn {
+  position: absolute; 
+  right: 0;
+  padding: 8px 16px;
+  background-color: #4caf50;
+  color: white;
+  border: 2px solid green;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.add-investment-btn:hover {
+  background-color: #45a049;
+}
+
+#chart-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+#chart svg {
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+}
